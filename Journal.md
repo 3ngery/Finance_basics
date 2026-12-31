@@ -26,3 +26,6 @@
 - Low rates encourage borrowing and spending, so demand goes up.
 - If supply does not increase as fast as demand, prices rise.
 - To slow inflation, the central bank usually raises rates.
+- 
+## In my own words
+The central bank controls the cost of borrowing. When borrowing gets cheaper, business owners borrow more to make profits. People get paid and buy more, so demand goes up and prices rise. To slow inflation, the central bank raises interest rates so borrowing slows down.
