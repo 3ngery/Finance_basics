@@ -1,0 +1,13 @@
+# My Learning Journal
+
+## Why I want to learn financial engineering
+
+### Questions I want to answer
+- Is there a problem in how liquidity is managed?
+- Are some assets mispriced?
+- How much do fear and war threats move gold, oil and wheat?
+- How do advertising and sales affect company share prices?
+- Who controls central banks' credit limits?
+- Why does the US, the world's largest economy, also have the largest government debt?
+- What links paper money to real value in spending and saving?
+
