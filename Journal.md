@@ -20,3 +20,9 @@
 - Liquidity means how fast I can turn something into cash without losing much value.
 - Money in the bank is the most liquid, then gold, then land.
 - Land is slow to sell because it needs a suitable buyer.
+
+## Lesson 3: Interest rates and central banks
+- Interest is the price of borrowing money.
+- Low rates encourage borrowing and spending, so demand goes up.
+- If supply does not increase as fast as demand, prices rise.
+- To slow inflation, the central bank usually raises rates.
