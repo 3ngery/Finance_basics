@@ -11,3 +11,7 @@
 - Why does the US, the world's largest economy, also have the largest government debt?
 - What links paper money to real value in spending and saving?
 
+## Lesson 1: Supply and demand
+- If supply drops and demand stays the same, the price goes up.
+- Fear of war can raise oil prices even before supply drops.
+- If the news turns out to be false, the price may fall back.
