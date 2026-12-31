@@ -15,3 +15,8 @@
 - If supply drops and demand stays the same, the price goes up.
 - Fear of war can raise oil prices even before supply drops.
 - If the news turns out to be false, the price may fall back.
+
+## Lesson 2: Liquidity
+- Liquidity means how fast I can turn something into cash without losing much value.
+- Money in the bank is the most liquid, then gold, then land.
+- Land is slow to sell because it needs a suitable buyer.
