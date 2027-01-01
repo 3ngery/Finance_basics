@@ -13,7 +13,7 @@ My first practice project while learning financial engineering.
 - `position_size.py`: calculates how much to invest based on my maximum loss and the possible price drop.
 - `compound.py`: shows how a price grows year by year with a fixed yearly increase.
 - `present_value.py`: calculates what a future amount is worth today.
--  
+- `risk_reward.py`: calculates net profit and the break-even win rate.
 ## What I learned
 - Return: how much I gained or lost, as a percentage.
 - Volatility: how much the price moves up and down.
