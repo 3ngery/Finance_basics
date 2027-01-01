@@ -11,7 +11,8 @@ My first practice project while learning financial engineering.
 - `compare.py`: compares the return and risk of different stocks.
 - `prices.csv`: sample price data (not real market data).
 - `position_size.py`: calculates how much to invest based on my maximum loss and the possible price drop.
-- 
+-  `compound.py`: shows how a price grows year by year with a fixed yearly increase.
+-  
 ## What I learned
 - Return: how much I gained or lost, as a percentage.
 - Volatility: how much the price moves up and down.
