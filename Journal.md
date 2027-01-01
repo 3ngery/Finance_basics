@@ -34,3 +34,8 @@ The central bank controls the cost of borrowing. When borrowing gets cheaper, bu
 - Price is what I pay. Value is what the thing is worth.
 - A simple estimate: yearly net profit x number of years I accept to get my money back.
 - Before trusting the profit number, I ask for proof.
+
+## Lesson 5: Time value of money
+- Money today is worth more than the same amount in the future.
+- I can invest today's money and may earn a profit.
+- Inflation means the same amount will buy less later.
