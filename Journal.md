@@ -51,3 +51,8 @@ The central bank controls the cost of borrowing. When borrowing gets cheaper, bu
 - The ratio alone is not enough. I also need the win rate.
 - Break-even win rate = 1 / (1 + reward), before fees.
 - Past results do not guarantee future results.
+
+## Lesson 8: Risk per trade
+- Losses can come one after another.
+- Risking 10% three times in a row turns 1000 into 729.
+- Risking a small part of my account makes recovery much easier.
