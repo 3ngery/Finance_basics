@@ -39,3 +39,9 @@ The central bank controls the cost of borrowing. When borrowing gets cheaper, bu
 - Money today is worth more than the same amount in the future.
 - I can invest today's money and may earn a profit.
 - Inflation means the same amount will buy less later.
+
+## Lesson 6: Present value
+- Present value tells me what future money is worth today.
+- With a 10% yearly return, I divide by 1.10 for each year.
+- To choose, I compare both amounts at the same point in time.
+- A guaranteed payment is different from a risky one.
