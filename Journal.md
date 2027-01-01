@@ -45,3 +45,9 @@ The central bank controls the cost of borrowing. When borrowing gets cheaper, bu
 - With a 10% yearly return, I divide by 1.10 for each year.
 - To choose, I compare both amounts at the same point in time.
 - A guaranteed payment is different from a risky one.
+- 
+## Lesson 7: Risk and reward
+- With 1:3, I risk 1 dollar to make 3 dollars.
+- The ratio alone is not enough. I also need the win rate.
+- Break-even win rate = 1 / (1 + reward), before fees.
+- Past results do not guarantee future results.
