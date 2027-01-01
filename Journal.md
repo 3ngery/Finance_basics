@@ -29,3 +29,8 @@
 - 
 ## In my own words
 The central bank controls the cost of borrowing. When borrowing gets cheaper, business owners borrow more to make profits. People get paid and buy more, so demand goes up and prices rise. To slow inflation, the central bank raises interest rates so borrowing slows down.
+
+## Lesson 4: Price vs. value
+- Price is what I pay. Value is what the thing is worth.
+- A simple estimate: yearly net profit x number of years I accept to get my money back.
+- Before trusting the profit number, I ask for proof.
